@@ -1,0 +1,1 @@
+// O código JavaScript ficaria aqui
